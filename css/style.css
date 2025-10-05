@@ -1,0 +1,243 @@
+/* Custom CSS for Creative Threads Client Pages */
+
+/* Import Google Fonts */
+body {
+    font-family: 'Raleway', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    padding-top: 76px; /* Account for fixed navbar */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* Header/Navigation */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #333;
+    text-decoration: none;
+}
+
+.navbar-brand.logo span {
+    color: #8B5A2B;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    color: #333;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #8B5A2B;
+}
+
+.admin-link {
+    background-color: #8B5A2B;
+    color: white !important;
+    border-radius: 5px;
+    padding: 0.5rem 1rem !important;
+    margin-left: 1rem !important;
+}
+
+.admin-link:hover {
+    background-color: #6d4621;
+}
+
+/* Hero Section */
+.hero {
+    padding-top: 2rem;
+    padding-bottom: 5rem;
+    background: linear-gradient(135deg, #f9f5f0 0%, #f0e6d6 100%);
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    background-color: #8B5A2B;
+    border-color: #8B5A2B;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #6d4621;
+    border-color: #6d4621;
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+    color: #8B5A2B;
+    border-color: #8B5A2B;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary.active {
+    background-color: #8B5A2B;
+    border-color: #8B5A2B;
+    color: white;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #8B5A2B;
+}
+
+/* Product Cards */
+.product-card {
+    margin-bottom: 2rem;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    transition: transform 0.5s ease;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-category {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background-color: #8B5A2B;
+    color: white;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.product-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #8B5A2B;
+}
+
+/* About Section */
+.about-preview {
+    background-color: #f8f9fa;
+}
+
+/* Additional styles for contact page */
+.text-brown {
+    color: #8B5A2B;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #8B5A2B;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #6d4621;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #f9f5f0;
+    color: #8B5A2B;
+}
+
+.accordion-button:focus {
+    border-color: #8B5A2B;
+    box-shadow: 0 0 0 0.2rem rgba(139, 90, 43, 0.25);
+}
+/* Footer */
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #8B5A2B;
+}
+
+/* Form Styling */
+.form-control {
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    border-radius: 4px;
+}
+
+.form-control:focus {
+    border-color: #8B5A2B;
+    box-shadow: 0 0 0 0.2rem rgba(139, 90, 43, 0.25);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.25rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    body {
+        padding-top: 66px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
